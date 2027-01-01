@@ -1,0 +1,59 @@
+[
+  {
+    "id": "edkam",
+    "title": "Edkam Computers Training College Website",
+    "date": "Jan 2025 – Mar 2025",
+    "preview": "edkamcomputerscollege.vercel.app",
+    "status": "5 Career Courses",
+    "description": "Built the public website for Edkam Computers Training College, bringing its five career-focused programs, course details, admissions, student portal, FAQs, and AI assistant into one responsive experience.",
+    "metrics": ["5 Career Courses", "Student Portal", "AI Assistant"],
+    "detail": "Designed and built the live website for Edkam Computers Training College in Maili Kumi, Nakuru. It presents five programs—Full-Stack Web Development, Data Science & Machine Learning, Cybersecurity Analyst Pro, Essential IT & Office Productivity, and Graphic Design Fundamentals—alongside course details, admissions applications, testimonials, FAQs, a student portal, and an AI assistant.",
+    "category": "web",
+    "image": "/projects/edkam.svg",
+    "imageAlt": "Illustrated preview of the Edkam college courses website",
+    "featured": true,
+    "url": "https://edkamcomputerscollege.vercel.app/"
+  },
+  {
+    "id": "knls",
+    "title": "KNLS, American Spaces — Web & Digital Initiative",
+    "date": "Nov 2024 – Apr 2025",
+    "preview": "KNLS · American Spaces",
+    "status": "Events & Portal",
+    "description": "Built and maintained the library website for smoother access to services and events, paired with tailored educator training materials, workshops, and social media promotion campaigns.",
+    "metrics": ["200+ attendees", "Educator Toolkits"],
+    "detail": "A community-centered web and digital initiative supporting the Kenya National Library Service and American Spaces. The work paired website maintenance with practical educator resources, workshops, and social content to improve access to services and events.",
+    "category": "community",
+    "image": "/projects/knls.svg",
+    "imageAlt": "Illustrated preview of a KNLS and American Spaces digital literacy event",
+    "featured": true
+  },
+  {
+    "id": "portfolio",
+    "title": "Personal Portfolio (Performance & Responsive Edition)",
+    "date": "Apr 2025 – May 2025",
+    "preview": "portfolio.v2",
+    "status": "-50% LCP",
+    "description": "Custom responsive developer portfolio showcasing design and coding craft; asset and layout optimization lifted engagement and cut page load times in half.",
+    "metrics": ["+30% engagement", "-50% load time"],
+    "detail": "A performance-minded portfolio refresh focused on responsive layouts, optimized assets, and clear project storytelling. The redesign improved engagement and cut page load times in half.",
+    "category": "web",
+    "image": "/projects/portfolio.svg",
+    "imageAlt": "Illustrated preview of Richard Macharia's responsive portfolio",
+    "featured": true
+  },
+  {
+    "id": "homelab",
+    "title": "Linux Systems & DevOps Track",
+    "date": "Ongoing · Self-Directed",
+    "preview": "user@homelab:~",
+    "status": "systemctl ok",
+    "description": "Hands-on homelab and open-source workspace applying Ubuntu/Linux server administration, user permissions, package management, Python tooling, networking, and back-end fundamentals toward production DevOps readiness.",
+    "metrics": ["Debian Server", "Python & Bash"],
+    "detail": "An evolving home lab for practicing practical Linux and DevOps skills. Current work includes Ubuntu server administration, users and permissions, package management, Python and Bash tooling, networking, and back-end fundamentals.",
+    "category": "systems",
+    "image": "/projects/homelab.svg",
+    "imageAlt": "Illustrated terminal preview of Linux server and DevOps commands",
+    "featured": false
+  }
+]

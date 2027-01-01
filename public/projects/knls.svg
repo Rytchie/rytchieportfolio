@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="810" viewBox="0 0 1440 810" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1440" y2="810" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E5F5F2"/>
+      <stop offset="1" stop-color="#F6F1E8"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="108" y1="211" x2="1248" y2="730" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F766E"/>
+      <stop offset="1" stop-color="#115E59"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1440v810H0z"/>
+  <rect x="58" y="46" width="1324" height="718" rx="28" fill="#fff" stroke="#CBD5E1" stroke-width="2"/>
+  <path d="M58 74a28 28 0 0 1 28-28h1268a28 28 0 0 1 28 28v72H58z" fill="#F8FAFC"/>
+  <circle cx="94" cy="93" r="10" fill="#EF4444"/>
+  <circle cx="126" cy="93" r="10" fill="#F59E0B"/>
+  <circle cx="158" cy="93" r="10" fill="#10B981"/>
+  <rect x="244" y="76" width="930" height="34" rx="17" fill="#E2E8F0"/>
+  <text x="284" y="99" fill="#475569" font-family="Arial,sans-serif" font-size="16">knls · american spaces · digital learning</text>
+  <rect x="86" y="183" width="1268" height="514" rx="24" fill="url(#panel)"/>
+  <circle cx="1144" cy="387" r="173" fill="#5EEAD4" fill-opacity=".12"/>
+  <circle cx="1144" cy="387" r="121" fill="#CCFBF1" fill-opacity=".13"/>
+  <text x="134" y="258" fill="#99F6E4" font-family="Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="3">KNLS · AMERICAN SPACES</text>
+  <text x="134" y="338" fill="#fff" font-family="Arial,sans-serif" font-size="43" font-weight="700">Digital skills that</text>
+  <text x="134" y="392" fill="#fff" font-family="Arial,sans-serif" font-size="43" font-weight="700">open new doors.</text>
+  <text x="134" y="441" fill="#CCFBF1" font-family="Arial,sans-serif" font-size="18">Learning, resources, and community connection.</text>
+  <rect x="134" y="476" width="196" height="54" rx="27" fill="#F0FDFA"/>
+  <text x="171" y="510" fill="#115E59" font-family="Arial,sans-serif" font-size="17" font-weight="700">Explore programs</text>
+  <rect x="766" y="288" width="436" height="295" rx="22" fill="#F0FDFA" fill-opacity=".97"/>
+  <rect x="800" y="326" width="166" height="221" rx="12" fill="#D1FAE5"/>
+  <rect x="987" y="326" width="180" height="95" rx="12" fill="#CCFBF1"/>
+  <rect x="987" y="438" width="180" height="109" rx="12" fill="#FEF3C7"/>
+  <path d="M822 379h122M822 401h100M822 423h116M822 465h102M822 487h112" stroke="#0F766E" stroke-width="9" stroke-linecap="round" opacity=".65"/>
+  <circle cx="1077" cy="373" r="24" fill="#0F766E" fill-opacity=".75"/>
+  <path d="M1013 484h128M1013 508h94" stroke="#B45309" stroke-width="9" stroke-linecap="round" opacity=".65"/>
+  <text x="800" y="625" fill="#ECFEFF" font-family="Arial,sans-serif" font-size="17">Workshops · Educator resources · Events</text>
+</svg>

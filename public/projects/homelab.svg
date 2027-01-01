@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="810" viewBox="0 0 1440 810" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1440" y2="810" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101A24"/>
+      <stop offset="1" stop-color="#172A33"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="181" y1="178" x2="1263" y2="681" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#182831"/>
+      <stop offset="1" stop-color="#0B141B"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1440v810H0z"/>
+  <circle cx="1252" cy="156" r="184" fill="#1C8A73" fill-opacity=".18"/>
+  <rect x="88" y="106" width="1264" height="598" rx="26" fill="#0B1118" stroke="#3B505C" stroke-width="3"/>
+  <path d="M88 132a26 26 0 0 1 26-26h1212a26 26 0 0 1 26 26v63H88z" fill="#253640"/>
+  <circle cx="128" cy="151" r="10" fill="#EF6A59"/>
+  <circle cx="160" cy="151" r="10" fill="#EAB95A"/>
+  <circle cx="192" cy="151" r="10" fill="#54C58B"/>
+  <text x="550" y="158" fill="#C3D0D6" font-family="Arial,sans-serif" font-size="17">user@homelab: ~</text>
+  <rect x="123" y="225" width="1194" height="435" rx="16" fill="url(#screen)"/>
+  <text x="166" y="292" fill="#55D6A3" font-family="monospace" font-size="24">$ sudo systemctl status nginx</text>
+  <text x="166" y="337" fill="#D1DCE1" font-family="monospace" font-size="21">● nginx.service — A high performance web server</text>
+  <text x="166" y="376" fill="#82D9AF" font-family="monospace" font-size="20">Active: active (running)</text>
+  <text x="166" y="445" fill="#55D6A3" font-family="monospace" font-size="24">$ python3 healthcheck.py</text>
+  <text x="166" y="490" fill="#D1DCE1" font-family="monospace" font-size="20">network .............. OK</text>
+  <text x="166" y="528" fill="#D1DCE1" font-family="monospace" font-size="20">disk space ........... OK</text>
+  <text x="166" y="566" fill="#D1DCE1" font-family="monospace" font-size="20">service status ....... OK</text>
+  <text x="166" y="625" fill="#89A0AB" font-family="monospace" font-size="17">Linux · Python · Bash · Networking</text>
+</svg>
