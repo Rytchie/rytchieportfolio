@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="810" viewBox="0 0 1440 810" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="20" x2="1300" y2="810" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EEF2FF"/>
+      <stop offset="1" stop-color="#E0E7FF"/>
+    </linearGradient>
+    <linearGradient id="hero" x1="120" y1="192" x2="885" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#312E81"/>
+      <stop offset="1" stop-color="#4F46E5"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1440v810H0z"/>
+  <rect x="58" y="46" width="1324" height="718" rx="28" fill="#fff" stroke="#CBD5E1" stroke-width="2"/>
+  <path d="M58 74a28 28 0 0 1 28-28h1268a28 28 0 0 1 28 28v72H58z" fill="#F8FAFC"/>
+  <circle cx="94" cy="93" r="10" fill="#EF4444"/>
+  <circle cx="126" cy="93" r="10" fill="#F59E0B"/>
+  <circle cx="158" cy="93" r="10" fill="#10B981"/>
+  <rect x="244" y="76" width="930" height="34" rx="17" fill="#E2E8F0"/>
+  <text x="284" y="99" fill="#475569" font-family="Arial,sans-serif" font-size="16">edkamcomputerscollege.vercel.app</text>
+  <text x="104" y="204" fill="#312E81" font-family="Arial,sans-serif" font-size="27" font-weight="700">Edkam Computers</text>
+  <text x="973" y="204" fill="#475569" font-family="Arial,sans-serif" font-size="19">Courses</text>
+  <text x="1086" y="204" fill="#475569" font-family="Arial,sans-serif" font-size="19">About</text>
+  <rect x="1192" y="174" width="150" height="54" rx="27" fill="#4F46E5"/>
+  <text x="1222" y="208" fill="#fff" font-family="Arial,sans-serif" font-size="17" font-weight="700">Apply now</text>
+  <rect x="86" y="252" width="1268" height="280" rx="24" fill="url(#hero)"/>
+  <circle cx="1176" cy="365" r="130" fill="#818CF8" fill-opacity=".26"/>
+  <circle cx="1176" cy="365" r="81" fill="#A5B4FC" fill-opacity=".38"/>
+  <text x="140" y="348" fill="#C7D2FE" font-family="Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="3">LEARN · BUILD · GROW</text>
+  <text x="140" y="410" fill="#fff" font-family="Arial,sans-serif" font-size="48" font-weight="700">Skills for your</text>
+  <text x="140" y="466" fill="#fff" font-family="Arial,sans-serif" font-size="48" font-weight="700">next opportunity.</text>
+  <text x="140" y="505" fill="#E0E7FF" font-family="Arial,sans-serif" font-size="18">Explore practical programs and start learning.</text>
+  <rect x="105" y="582" width="376" height="136" rx="18" fill="#fff" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="509" y="582" width="376" height="136" rx="18" fill="#fff" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="913" y="582" width="376" height="136" rx="18" fill="#fff" stroke="#E2E8F0" stroke-width="2"/>
+  <circle cx="149" cy="633" r="20" fill="#DBEAFE"/>
+  <circle cx="553" cy="633" r="20" fill="#EDE9FE"/>
+  <circle cx="957" cy="633" r="20" fill="#DCFCE7"/>
+  <text x="184" y="640" fill="#0F172A" font-family="Arial,sans-serif" font-size="19" font-weight="700">Office Productivity</text>
+  <text x="588" y="640" fill="#0F172A" font-family="Arial,sans-serif" font-size="19" font-weight="700">Graphic Design</text>
+  <text x="992" y="640" fill="#0F172A" font-family="Arial,sans-serif" font-size="19" font-weight="700">Cybersecurity</text>
+  <text x="133" y="684" fill="#64748B" font-family="Arial,sans-serif" font-size="16">Build practical digital skills.</text>
+  <text x="537" y="684" fill="#64748B" font-family="Arial,sans-serif" font-size="16">Learn creative tools and craft.</text>
+  <text x="941" y="684" fill="#64748B" font-family="Arial,sans-serif" font-size="16">Explore modern security skills.</text>
+</svg>

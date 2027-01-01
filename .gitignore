@@ -1,0 +1,9 @@
+.next/
+node_modules/
+.env*.local
+out/
+next-env.d.ts
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+.DS_Store
