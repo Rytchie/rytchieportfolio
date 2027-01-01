@@ -36,7 +36,7 @@ export default async function ProjectDetailPage({
 
   return (
     <div className="projects-page">
-      <ProjectNavigation />
+      <ProjectNavigation searchScope="project" />
       <main className="page-content project-detail">
         <Link className="back-link" href="/projects">← All projects</Link>
         <header className="detail-heading">

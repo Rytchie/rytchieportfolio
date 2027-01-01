@@ -6,6 +6,7 @@ const colorScheme = window.matchMedia("(prefers-color-scheme: dark)");
 const motionPreference = localStorage.getItem("portfolio-motion");
 let themeMode = localStorage.getItem("portfolio-theme") ?? "light";
 let menuOpener = null;
+let menuScrollY = 0;
 let toastTimer;
 let themeTransitionTimer;
 
@@ -41,6 +42,9 @@ function closeMenu() {
   menuOpener?.setAttribute("aria-expanded", "false");
   menuOpener?.focus({ preventScroll: true });
   menuOpener = null;
+  root.classList.remove("menu-open");
+  root.style.removeProperty("--menu-scroll-y");
+  window.scrollTo(0, menuScrollY);
 }
 
 setTheme(themeMode, false);
@@ -54,9 +58,12 @@ document.addEventListener("click", async (event) => {
 
   switch (control.dataset.action) {
     case "open-menu":
-      if (menu) {
+      if (menu && menu.hidden) {
         menuOpener = control;
         control.setAttribute("aria-expanded", "true");
+        menuScrollY = window.scrollY;
+        root.style.setProperty("--menu-scroll-y", `-${menuScrollY}px`);
+        root.classList.add("menu-open");
         menu.hidden = false;
         menu.querySelector(".icon-button")?.focus();
       }

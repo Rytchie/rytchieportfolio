@@ -4,6 +4,7 @@ import type { ReactNode } from "react";
 import ProjectCard from "../components/project-card";
 import RevealController from "../components/reveal-controller";
 import BrandMark from "../components/brand-mark";
+import FloatingDock from "../components/floating-dock";
 import MenuTrigger, { MenuCloseButton } from "../components/menu-trigger";
 import { getProjects } from "../lib/projects";
 
@@ -247,14 +248,7 @@ export default async function Portfolio() {
         </section>
       </main>
 
-      <nav className="floating-dock liquid-glass" aria-label="Quick navigation">
-        <a href="#hero" aria-label="Home"><Icon>home</Icon><span className="dock-tooltip">Home</span></a>
-        <Link href="/blog" aria-label="Blog"><Icon>article</Icon><span className="dock-tooltip">Blog</span></Link>
-        <Link href="/projects" aria-label="All projects"><Icon>folder_code</Icon><span className="dock-tooltip">All Projects</span></Link>
-        <a href="#skills" aria-label="Education and skills"><Icon>verified</Icon><span className="dock-tooltip">Skills</span></a>
-        <a href="#contact" aria-label="Contact"><Icon>mail</Icon><span className="dock-tooltip">Contact</span></a>
-        <button type="button" aria-label="Toggle theme" data-action="toggle-theme"><ThemeIcon /><span className="dock-tooltip">Theme</span></button>
-      </nav>
+      <FloatingDock searchScope="all" />
       <RevealController />
 
       <div id="menu-overlay" className="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="menu-title" hidden>

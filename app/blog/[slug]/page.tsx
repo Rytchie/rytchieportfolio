@@ -49,7 +49,7 @@ export default async function BlogPostPage({
 
   return (
     <div className="projects-page">
-      <ProjectNavigation />
+      <ProjectNavigation searchScope="article" />
       <main className="page-content blog-article">
         <Link className="back-link" href="/blog">← All articles</Link>
         <header className="blog-article-heading">

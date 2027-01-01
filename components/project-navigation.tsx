@@ -1,5 +1,7 @@
 import Link from "next/link";
 import BrandMark from "./brand-mark";
+import FloatingDock from "./floating-dock";
+import type { SearchScope } from "../lib/search-types";
 
 function BulbIcon({ lit }: { lit: boolean }) {
   return (
@@ -14,7 +16,7 @@ function ThemeIcon() {
   return <span className="theme-icon" aria-hidden="true"><BulbIcon lit={false} /><BulbIcon lit /></span>;
 }
 
-export default function ProjectNavigation() {
+export default function ProjectNavigation({ searchScope }: { searchScope: SearchScope }) {
   return (
     <header className="topbar-wrap">
       <nav className="topbar liquid-glass" aria-label="Primary navigation">
@@ -27,10 +29,10 @@ export default function ProjectNavigation() {
         </div>
         <div className="topbar-actions">
           <Link className="button button-subtle small-button mobile-blog-link" href="/blog">Blog</Link>
-          <Link className="button button-subtle small-button portfolio-link" href="/#projects">Back to portfolio</Link>
           <button type="button" className="icon-button theme-toggle" aria-label="Toggle light or dark theme" data-action="toggle-theme"><ThemeIcon /></button>
         </div>
       </nav>
+      <FloatingDock searchScope={searchScope} />
     </header>
   );
 }

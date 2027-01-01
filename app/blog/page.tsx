@@ -13,7 +13,7 @@ export default async function BlogPage() {
 
   return (
     <div className="projects-page">
-      <ProjectNavigation />
+      <ProjectNavigation searchScope="article" />
       <main className="page-content blog-archive">
         <header className="archive-heading">
           <span className="eyebrow">NOTES &amp; GUIDES</span>

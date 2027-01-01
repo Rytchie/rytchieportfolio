@@ -25,7 +25,7 @@ export default async function ProjectsPage({
 
   return (
     <div className="projects-page">
-      <ProjectNavigation />
+      <ProjectNavigation searchScope="project" />
       <main className="page-content projects-archive">
         <header className="archive-heading">
           <span className="eyebrow">PROJECT ARCHIVE</span>
